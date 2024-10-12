@@ -1,0 +1,16 @@
+Welcome to the BlenderGeoModeller wiki!
+
+
+*(10/12/2024) This wiki is currently in the process of being created...several links will be missing or incomplete*
+
+
+
+For example work flows, please use the following links;
+
+- Importing Topography and Draping Images (BlenderGIS)
+- Desurveying data and Importing Drill Holes
+- Managing and Stylizing Drill Hole Data
+- Using Point Data
+- Creating a Geologic Model Using Gempy
+- Creating Interpolated Block Models and Grade Shell Meshes
+- Creating Structral Discs and Planes
