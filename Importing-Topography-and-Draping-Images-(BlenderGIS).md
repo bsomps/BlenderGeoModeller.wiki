@@ -1,4 +1,4 @@
-For detailed documentation on BlenderGIS, Please refer to the github page here:
+For detailed documentation on BlenderGIS, Please refer to the github page here: https://github.com/domlysz/BlenderGIS
 
 This work flow example will go through how to set up topography and use georeferenced images from GIS software (QGIS used here) at the project scale.
 
