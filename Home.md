@@ -8,7 +8,7 @@ Welcome to the BlenderGeoModeller wiki!
 For example work flows, please use the following links;
 
 - [Importing Topography and Draping Images (BlenderGIS)](https://github.com/bsomps/BlenderGeoModeller/wiki/Importing-Topography-and-Draping-Images-(BlenderGIS))
-- [Desurveying data and Importing Drill Holes](https://github.com/bsomps/BlenderGeoModeller/wiki/Importing-Topography-and-Draping-Images-(BlenderGIS))
+- [Desurveying data and Importing Drill Holes](https://github.com/bsomps/BlenderGeoModeller/wiki/Desurveying-data-and-Importing-Drill-Holes)
 - Managing and Stylizing Drill Hole Data
 - Using Point Data
 - Creating a Geologic Model Using Gempy
