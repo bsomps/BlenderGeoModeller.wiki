@@ -1,3 +1,5 @@
+# Desurvey Drill Hole Data
+
 The **Desurvey Tool** allows users to convert interval data from drill holes (in `.CSV` format) into data points represented as curve objects along a continuous drill hole trace. This tool interpolates the survey data (including azimuth and dip) to create a 3D representation of the drill hole based on the collar, survey, and drill hole data.
 
 ## Input Data
@@ -5,6 +7,11 @@ The **Desurvey Tool** allows users to convert interval data from drill holes (in
 - **Drill Hole Data**: Must contain intervals defined by `from_depth` and `to_depth`correlated to a unique `hole ID`plus any numerical or categorical data columns.
 - **Survey Data**: Must contain the azimuth and dip measurements at specified depths for each `hole ID`.
 - **Collar Data**: Must contain the easting (X), northing (Y), and elevation (Z) of the drill hole collars.
+
+**NOTE** collar data CSV can act as the survey data if you do not have survey data or do not wish to use the survey data. In this case, upload your collar sheet in place of the survey sheet and and include the azimuth and dip of each hole and include a `final depth` column as the `depth of survey`
+
+
+<img src="https://github.com/user-attachments/assets/abc7b926-6ea9-4ae4-8797-aa10db326217" alt="Desurvey_" width="400"/>
 
 ## How it Works
 
