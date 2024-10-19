@@ -20,7 +20,7 @@ https://github.com/user-attachments/assets/60733663-e830-4dd2-b26d-bf60ced3251a
 
 **3.** The topography will display as a single mesh object. The object has two modifiers (UV map and displacement texture) so you will need to right click on the object → convert to mesh in order to make the modifiers permanent and see the wire frame. 
 
-**4.** To drape a raster image on your topography, select Import → Georeferenced Raster, on the right hand side of the window select mode: 'Basemap on Mesh', set objects to the DEM object, and ensure your scene georeferencing matches your DEM CRS. Click 'Import Georaster'. 
+**4.** To drape a raster image on your topography, select Import → Georeferenced Raster, on the right hand side of the window select mode: 'Basemap on Mesh', set objects to the DEM object, and ensure your scene georeferencing matches your DEM CRS. Click `Import Georaster`. 
 
 **5.** You can continue to add draped rasters this 
 
