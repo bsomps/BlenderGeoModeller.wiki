@@ -53,3 +53,7 @@ The **Desurvey Tool** allows users to convert interval data from drill holes (in
 
 7. **Output**:
     - After completing the desurveying process, the tool offers users the option to export the desurveyed data as a CSV file which can then be used in the `Import Drill Holes` fucntion
+
+# Importing Drill Holes
+
+**1.** Go to `Drilling` -> `Import Drill Holes (.CSV)` 
