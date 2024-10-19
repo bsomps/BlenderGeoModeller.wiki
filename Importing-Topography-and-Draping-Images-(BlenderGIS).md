@@ -22,7 +22,7 @@ https://github.com/user-attachments/assets/60733663-e830-4dd2-b26d-bf60ced3251a
 
 **4.** To drape a raster image on your topography, select Import → Georeferenced Raster, on the right hand side of the window select mode: `Basemap on Mesh`, set objects to the DEM object, and ensure your scene georeferencing matches your DEM CRS. Click `Import Georaster`. 
 
-**5.** You can continue to add draped rasters this 
+**5.** You can continue to add draped rasters, but note they will get stored in the `Active Materials Index`and will not automatically update in the viewport. You will need to select the topography mesh object, tab to go into `Edit Mode`, hit `A` to select all vertices, and navigate to `Material Properties`. Here you will find the `Active Materials Index` and can switch between rasters by clicking `Assign`.  
 
 https://github.com/user-attachments/assets/81a18847-50c3-40ba-8620-b3240c33a0c2
 
