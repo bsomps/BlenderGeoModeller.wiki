@@ -49,10 +49,16 @@ The **Desurvey Tool** allows users to convert interval data from drill holes (in
 # Importing Drill Holes
 
 **1.** Go to `Drilling` -> `Import Drill Holes (.CSV)` 
+
 **2.** Click `Load CSV` to bring up the file browser and navigate to the desurveyed data file. 
+
 **3.** Once the data file is selected, the drop downs will automatically populate; fill in the appropriate data columns for `Hole_id`, `X` (your desurveyed x coordinate), `Y` (your desurveyed y coordinate) and `Z`(your desurveyed elevation coordinate). Click `Import Drill Holes`
+
 **4** Three collections will populate into your scene and outline; 
+
       1) `Drill Hole Collection` 
+
       2) 'Hole ID Collection`
+
       3) `Drill Hole Traces`
 
