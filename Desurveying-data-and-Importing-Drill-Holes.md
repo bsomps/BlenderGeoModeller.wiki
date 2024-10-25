@@ -1,6 +1,6 @@
 # Desurvey Drill Hole Data
 
-The **Desurvey Tool** allows users to convert interval data from drill holes (in `.CSV` format) into data points represented as curve objects along a continuous drill hole trace. This tool interpolates the survey data (including azimuth and dip) to create a 3D representation of the drill hole based on the collar, survey, and drill hole data.
+The **Desurvey Tool** allows users to convert interval data from drill holes (in `.CSV` format) into data points represented as curve objects along a continuous drill hole trace. This tool interpolates the survey data (including azimuth and dip) to create a 3D representation of the drill hole based on the collar, survey, and drill hole interval data.
 
 ## Input Data
 
