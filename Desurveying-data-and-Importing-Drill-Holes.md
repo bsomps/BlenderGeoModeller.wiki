@@ -19,11 +19,7 @@ The **Desurvey Tool** allows users to convert interval data from drill holes (in
     - The tool first sorts the drill hole data by `hole_id` and `to_depth`, ensuring that the intervals are processed in sequence from shallowest to deepest.
     - Each drill hole is uniquely identified by its `hole_id`, and the collar data provides the initial starting coordinates (`easting`, `northing`, and `elevation`).
 
-2. **Vertex Creation**:
-    - The tool begins by creating a vertex at the `to_depth` of each interval from the drill hole data. The first vertex for each hole is located at the drill collar's coordinates (`easting`, `northing`, and `elevation`) corresponding to the hole's surface position.
-    - If gaps exist between intervals (e.g., if there is a difference between the `to_depth` of one interval and the `from_depth` of the next), the tool fills these gaps by creating infill points.
-
-3. **Interpolating Survey Data**:
+2. **Interpolating Survey Data**:
     - For each interval, the tool uses the survey data to interpolate the drill hole's trajectory. The azimuth and dip values are retrieved from the survey data by looking up the appropriate depth.
     - The tool approximates the `x`, `y`, and `z` coordinates for the next point using the depth difference between consecutive intervals and the survey data.
     - The calculation for each interval follows these steps:
@@ -41,17 +37,13 @@ The **Desurvey Tool** allows users to convert interval data from drill holes (in
           ```
     - These calculations are performed iteratively, accumulating the coordinate changes as the tool progresses down the drill hole trace.
 
-4. **Final 3D Curve Generation**:
-    - Using the interpolated `x`, `y`, and `z` coordinates, the tool generates a curve objects for each interval as well as continuous 3D curve for each drill hole (drill hole trace).
-    - Each curve object consists of vertices that represent the locations of the drill hole path at each interval's `to_depth`.
-
-5. **Handling Infill Rows**:
+3. **Handling Infill Rows**:
     - If there are gaps between consecutive intervals, the tool automatically generates additional rows for missing intervals. These infill rows help to ensure that the drill hole trace remains continuous, especially in cases where no data is available for specific depths.
 
-6. **Error Handling**:
+4. **Error Handling**:
     - The tool checks for missing data in the collar or survey files and ensures that all drill holes are represented correctly. It also warns users if a hole ID is missing from either the collar or survey data.
 
-7. **Output**:
+5. **Output**:
     - After completing the desurveying process, the tool offers users the option to export the desurveyed data as a CSV file which can then be used in the `Import Drill Holes` fucntion
 
 # Importing Drill Holes
