@@ -16,7 +16,7 @@ https://github.com/user-attachments/assets/60733663-e830-4dd2-b26d-bf60ced3251a
 
 **1.** With the BlenderGIS add on installed, navigate to the GIS button in the upper horizontal tool bar (make sure your in object mode), select Import → Georeferenced Raster. This will open your file browser.
 
-**2.** Select the .tif file, and on the right hand side of the window select mode: `DEM as Displacement Texture`, subdivision: `subsurf`, check box for smooth relief, and set up your scene georeferencing (make sure to match the CRS of your drill hole or point data). Click `Import Georaster`.
+**2.** Select the .tif file, and on the right hand side of the window select → mode: `DEM as Displacement Texture`, subdivision: `subsurf`, check box for smooth relief, and set up your scene georeferencing (make sure to match the CRS of your drill hole or point data). Click `Import Georaster`.
 
 **3.** The topography will display as a single mesh object. The object has two modifiers (UV map and displacement texture) so you will need to right click on the object → convert to mesh in order to make the modifiers permanent and see the wire frame. 
 
