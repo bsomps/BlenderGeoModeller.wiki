@@ -56,7 +56,7 @@ The **Desurvey Tool** allows users to convert interval data from drill holes (in
 
 **4.** Three collections will populate into your scene and outline; `Drill Hole Collection`, `Hole ID Collection` and `Drill Hole Traces`
 
-- **Drill Hole Collection**: This collection holds the interval data, ie each row in your CSV corresponds to a curve object along the drill trace.
+- **Drill Hole Collection**: This collection holds the all the interval data, i.e. each row in your CSV corresponds to a curve object along the drill trace.
 - **Hole ID Collection**: This collection holds all the unique hole IDs. The `Name` is turned on so that labels are present.
 - **Drill Hole Traces**: This collection holds the drill holes traces, this is a single curve object as line to represent the full extent of the drill hole. This is a nice light-whieght way to show the drill holes without having thousands of object visible in the scene. It also comes in handy when querying the data. 
 
