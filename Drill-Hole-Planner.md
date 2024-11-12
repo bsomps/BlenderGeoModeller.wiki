@@ -1,4 +1,4 @@
-The drill hole planner operator is designed to import planned drill holes from a collar table (CSV file). Please ensure your CSV has columns for the following  input data; 
+The drill hole planner operator is designed to both export and import planned drill holes from a collar table (CSV file). Please ensure your CSV has columns for the following  input data; 
 
 ## Input Data
 
