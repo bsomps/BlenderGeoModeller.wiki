@@ -31,6 +31,11 @@ In addition to adding planned drill holes via a collar table, you can also manua
 
 **2.** In `Edit Mode`, simplify the curve object by deleting all vertices except the two end points. 
 
-**3.** In edit mode, you can now move these two vertices around (select them, hit `G` to grab and move around) until you've achieved the correct location and orientation of you planned drill hole. In Object Mode, you can select the entire object and move/rotate as well. 
+**3.** In edit mode, you can now move these two vertices around (select them, hit `G` to grab and move around) until you've achieved the correct location and orientation of your planned drill hole. In Object Mode, you can select the entire object and move/rotate as well. 
 
+**4.** Put all of your manually created planned drill holes into a single collection. This can be done by selecting them all at once, right click on the viewport, and select `Move to Collection`. Here, you can create a new collection to put them into. 
+
+**5.** Under the `Drill Hole Planner` drop down menu, find the option for `Export Planned Drill Holes`, and choose the collection which holds the objects. 
+
+**6.** Click `Export Planned Drill Holes`. This will bring up your file browser, where you can save as CSV to your files.
 
