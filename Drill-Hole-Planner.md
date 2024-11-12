@@ -27,7 +27,7 @@ The drill hole planner operator is designed to import planned drill holes from a
 
 In addition to adding planned drill holes via a collar table, you can also manually create drill holes as curve objects (lines) and then export these objects back into collar table format (CSV).
 
-**1.** In `Object Mode`, create a curve object by going to Add- Curve - Path. 
+**1.** In `Object Mode`, create a curve object by going to Add → Curve → Path. 
 
 **2.** In `Edit Mode`, simplify the curve object by deleting all vertices except the two end points. 
 
