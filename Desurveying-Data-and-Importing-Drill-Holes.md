@@ -62,3 +62,7 @@ The **Desurvey Tool** allows users to convert interval data from drill holes (in
 
 **5.** All your data is now brought in as custom properties under its respective interval object (the individual curve objects under `Drill Hole Collection`). You can access these properties by selecting the object and navigating to `Object Properties` and apply the drop down for `Custom Properties`. Scroll down to view all the custom properties. 
 
+![ddhclip](https://github.com/user-attachments/assets/1032aae7-ed98-4e09-b931-9e9593afb021)
+
+
+
