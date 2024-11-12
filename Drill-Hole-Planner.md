@@ -33,9 +33,20 @@ In addition to adding planned drill holes via a collar table, you can also manua
 
 **3.** In edit mode, you can now move these two vertices around (select them, hit `G` to grab and move around) until you've achieved the correct location and orientation of your planned drill hole. In Object Mode, you can select the entire object and move/rotate as well. 
 
+**4.** Ensure each object is named what you would like the `Hole ID` to be.
+
 **4.** Put all of your manually created planned drill holes into a single collection. This can be done by selecting them all at once, right click on the viewport, and select `Move to Collection`. Here, you can create a new collection to put them into. 
 
 **5.** Under the `Drill Hole Planner` drop down menu, find the option for `Export Planned Drill Holes`, and choose the collection which holds the objects. 
 
 **6.** Click `Export Planned Drill Holes`. This will bring up your file browser, where you can save as CSV to your files.
 
+The export will automatically create columns for; 
+
+- **Hole ID**: The name your assigned each object in the outliner)
+- **X**: Generates the  easting coordinate in your assigned CRS.
+- **Y**: Generates the  northing coordinate in your assigned CRS.
+- **Z**: Generates the elevation value in your assigned CRS
+- **Total Depth**: Calculates the total depth based on scene CRS
+- **Azimth**: Calculates the azimuth (0-360) for each hole. 
+- **Dip**: Calculates the dip (0-90) for each hole. 
