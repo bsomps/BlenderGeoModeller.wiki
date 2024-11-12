@@ -13,9 +13,13 @@ The drill hole planner operator is designed to import planned drill holes from a
 ## Importing Planned Drill Holes
 
 **1.** Under `Drilling` click the drop down arrow for `Drill Hole Planner`
+
 **2.** Select `Load Planned Drill Holes (CSV)`. This will bring up your file browser, select your planned drill hole CSV file. 
+
 **3.** Fill in the populated columns as appropriate. 
+
 **4** Select `Render Planned Drill Holes`
+
 - This will render the planned drill holes as single curve objects into your scene. Each hole will be titled as the `Hole ID` assigned in your CSV file within the outliner. 
 
 
