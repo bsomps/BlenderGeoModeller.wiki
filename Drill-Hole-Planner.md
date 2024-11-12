@@ -43,9 +43,9 @@ In addition to adding planned drill holes via a collar table, you can also manua
 
 The export will automatically create columns for; 
 
-- **Hole ID**: The name your assigned each object in the outliner)
-- **X**: Generates the  easting coordinate in your assigned CRS.
-- **Y**: Generates the  northing coordinate in your assigned CRS.
+- **Hole ID**: The name you've assigned each object in the outliner
+- **X**: Generates the easting coordinate in your assigned CRS.
+- **Y**: Generates the northing coordinate in your assigned CRS.
 - **Z**: Generates the elevation value in your assigned CRS
 - **Total Depth**: Calculates the total depth based on scene CRS
 - **Azimth**: Calculates the azimuth (0-360) for each hole. 
