@@ -9,7 +9,7 @@ For example work flows, please use the following links;
 
 - [Importing Topography and Draping Images (BlenderGIS)](https://github.com/bsomps/BlenderGeoModeller/wiki/Importing-Topography-and-Draping-Images-(BlenderGIS))
 - [Desurveying Data and Importing Drill Holes](https://github.com/bsomps/BlenderGeoModeller/wiki/Desurveying-data-and-Importing-Drill-Holes)
-- Drill Hole Planner
+- [Drill Hole Planner](https://github.com/bsomps/BlenderGeoModeller/wiki/Drill-Hole-Planner)
 - Managing and Stylizing Drill Hole Data
 - Using Point Data
 - Creating a Geologic Model Using Gempy
