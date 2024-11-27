@@ -38,7 +38,7 @@ The **Desurvey Tool** allows users to convert interval data from drill holes (in
     - These calculations are performed iteratively, accumulating the coordinate changes as the tool progresses down the drill hole trace.
 
 3. **Handling Infill Rows**:
-    - If there are gaps between consecutive intervals, the tool automatically generates additional rows for missing intervals. These infill rows help to ensure that the drill hole trace remains continuous, especially in cases where no data is available for specific depths.
+    - If there are gaps between consecutive intervals, the tool automatically generates additional rows for missing intervals. These infill rows help to ensure that the drill hole trace remains continuous, especially in cases where no data is available for specific depths. (i.e. you want to desurvey assay data but only assayed a select part of the hole)
 
 4. **Error Handling**:
     - The tool checks for missing data in the collar or survey files and ensures that all drill holes are represented correctly. It also warns users if a hole ID is missing from either the collar or survey data.
