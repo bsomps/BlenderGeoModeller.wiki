@@ -4,6 +4,6 @@ The `Manage Drill Holes` function works by accessing the all the custom properti
 
 **1.** Under `Drilling` click the drop down arrow for `Manage Drill Holes`
 
-**2.** Select `Load Planned Drill Holes (CSV)`. This will bring up your file browser, select your planned drill hole CSV file. 
+**2.**  
 
-**3.** Fill in the populated columns as appropriate. 
+**3.** 
