@@ -25,13 +25,18 @@ The `Manage Drill Holes` function works by accessing the all the custom properti
       - This method will dynamically size the data points (curve objects) along a log scale or linear scale based on the values. Bigger values get bigger sizes. 
        - 1. Select an attribute to apply the sizing to
        - 2. Switch to a linear scale is desired
-       - 3. Use the scaling factor to size op or down the entire group. ('1' means no scaling is applied)
+       - 3. Use the scaling factor to size up or down the entire group. ('1' means no scaling is applied)
 
    - Contacts to points (categorical data)
        - When this option is applied, it will generate a disc object along the lower contacts of contrasting categorical values. This means if you have 10 objects called 'sandstone' all adjacent to each other, it will only create the disc when it encounters a different value (ie mudstone)
        - These disc objects will appear in your scene and as a collection in your outliner. They include the name (copied over) as well as fields for azimuth, dip and polarity as custom properties. 
 
-   - Legend
+   - Legend (numerical **OR** categorical data)
+       - to generate the legend you must ensure that you have the `text editor` open in one of your editor types. For example, you can change your outliner to text editor by clicking the change editor type icon in the upper left corner of the outliner. Once this is open, the legend will generate in this space. 
+
+**7.** Click `Render` to apply the style
+
+Any inputs and settings can be changed or adjusted and once `Render` is clicked again it will overwrite the previous style  
       
       
       
