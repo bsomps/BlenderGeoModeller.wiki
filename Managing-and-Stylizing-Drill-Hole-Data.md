@@ -25,7 +25,7 @@ The `Manage Drill Holes` function works by accessing the all the custom properti
       - This method will dynamically size the data points (curve objects) along a log scale or linear scale based on the values. Bigger values get bigger sizes. 
        - 1. Select an attribute to apply the sizing to
        - 2. Switch to a linear scale is desired
-       - 3. Using the scaling factor to size op or down the entire group.
+       - 3. Use the scaling factor to size op or down the entire group. ('1' means no scaling is applied)
 
    - Contacts to points (categorical data)
        - When this option is applied, it will generate a disc object along the lower contacts of contrasting categorical values. This means if you have 10 objects called 'sandstone' all adjacent to each other, it will only create the disc when it encounters a different value (ie mudstone)
