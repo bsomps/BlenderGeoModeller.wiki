@@ -13,16 +13,12 @@ The `Manage Drill Holes` function works by accessing the all the custom properti
 **5.** Choose a desired size (circumference of the cylinders along the drill trace). This defaults to '5' which is generally a good place to start. 
 
 **6.** Utilize the option check boxes:
-
-### 6.1 Normalizing the Color Map with IQR
-
-This add-on uses the **Interquartile Range (IQR)** method to adjust how numerical values are mapped to colors, without removing or excluding any data points. Here's how it works:
-
-#### What is IQR?
-The IQR is a measure of statistical dispersion that represents the range of the middle 50% of the data. It is calculated as:
-
-
-
-    
+   - Normalize color mapping:
+      - **Interquartile Range (IQR)** adjusts the color mapping range based on the middle 50% of the data.
+      - Bounds are calculated as:
+        - `Lower Bound = Q1 - (scaling_factor × IQR)`
+        - `Upper Bound = Q3 + (scaling_factor × IQR)`
+      - Values outside these bounds are mapped to the gradient's minimum or maximum colors.
+      - Focuses the color gradient on core data trends without excluding any values.
 
 
