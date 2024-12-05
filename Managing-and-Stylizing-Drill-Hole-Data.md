@@ -13,7 +13,7 @@ The `Manage Drill Holes` function works by accessing the all the custom properti
 **5.** Choose a desired size (circumference of the cylinders along the drill trace). This defaults to '5' which is generally a good place to start. 
 
 **6** Utilize the option check boxes
-    - dasgfa
+
 
 
 
