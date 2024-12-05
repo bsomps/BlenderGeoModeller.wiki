@@ -20,6 +20,12 @@ The `Manage Drill Holes` function works by accessing the all the custom properti
         - `Upper Bound = Q3 + (scaling_factor × IQR)`
       - This Focuses the color gradient on core data trends without excluding any values, making subtle differences more recognizable. 
       - Increasing the `Scaling Factor` will increase the upper the lower bounds of the data range, thus creating a color map where outliers are highlighted more
+
+   - Log Scale Sizing:
+      - This method will dynamically size the data points (curve objects) along a log scale or linear scale based on the values. Bigger values get bigger sizes. 
+       - 1. Select an attribute to apply the sizing to
+       - 2. 
+      
       
       
 
