@@ -24,7 +24,7 @@ The `Manage Drill Holes` function works by accessing the all the custom properti
    - Log Scale Sizing (numerical data):
       - This method will dynamically size the data points (curve objects) along a log scale or linear scale based on the values. Bigger values get bigger sizes. 
        - 1. Select an attribute to apply the sizing to
-       - 2. Switch to a linear scale is desired
+       - 2. Switch to a linear scale if desired
        - 3. Use the scaling factor to size up or down the entire group. ('1' means no scaling is applied)
 
    - Contacts to points (categorical data)
@@ -40,7 +40,19 @@ Any inputs and settings can be changed or adjusted. Click `Render` again and it 
 
 
 ## Drill Hole Data Query ##
-      
+
+**1.** Under `Drilling` click the drop down arrow for `Drill Data Query`
+
+**2.**  Choose the collection holding your drill hole data (This will be called `Drill Hole Collection` if it has not been renamed)
+
+**3.** Choose the query property from the populated list 
+   - If the property is **numerical** the lower and upper bounds of the data column are calculated and presented in a text box. Change the upper and lower bounds to query out everything outside of this defined range
+   - If the property is **categorical** check boxes of each unique value will populate. check boxes for values to keep, all others are queried out. 
+
+**4.** Click `Apply Query` to hide objects that are queried out. 
+
+**5.** Click `Reset Query` to bring back the default state.  
+   
       
       
 
