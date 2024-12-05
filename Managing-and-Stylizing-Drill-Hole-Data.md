@@ -12,13 +12,15 @@ The `Manage Drill Holes` function works by accessing the all the custom properti
 
 **5.** Choose a desired size (circumference of the cylinders along the drill trace). This defaults to '5' which is generally a good place to start. 
 
-**6.** Utilize the option check boxes:
+**6.** Utilize the optional check boxes:
    - Normalize color mapping:
-      - **Interquartile Range (IQR)** adjusts the color mapping range based on the middle 50% of the data.
+      - This method uses the **Interquartile Range (IQR)** which adjusts the color mapping range based on the middle 50% of the data.
       - Bounds are calculated as:
         - `Lower Bound = Q1 - (scaling_factor × IQR)`
         - `Upper Bound = Q3 + (scaling_factor × IQR)`
-      - Values outside these bounds are mapped to the gradient's minimum or maximum colors.
-      - Focuses the color gradient on core data trends without excluding any values.
+      - This Focuses the color gradient on core data trends without excluding any values, making subtle differences more recognizable. 
+      - Increasing the `Scaling Factor` will increase the upper the lower bounds of the data range, thus creating a color map where outliers are highlighted more
+      
+      
 
 
