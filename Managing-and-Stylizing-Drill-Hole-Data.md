@@ -14,6 +14,5 @@ The `Manage Drill Holes` function works by accessing the all the custom properti
 
 **6** Utilize the option check boxes
 
-
-
+    - The tool first sorts the drill hole data by `hole_id` and `to_depth`, ensuring that the intervals are processed in sequence from shallowest to deepest.
 
