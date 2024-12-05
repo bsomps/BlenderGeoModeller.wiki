@@ -14,6 +14,15 @@ The `Manage Drill Holes` function works by accessing the all the custom properti
 
 **6.** Utilize the option check boxes:
 
+### 6.1 Normalizing the Color Map with IQR
+
+This add-on uses the **Interquartile Range (IQR)** method to adjust how numerical values are mapped to colors, without removing or excluding any data points. Here's how it works:
+
+#### What is IQR?
+The IQR is a measure of statistical dispersion that represents the range of the middle 50% of the data. It is calculated as:
+
+
+
     
 
 
