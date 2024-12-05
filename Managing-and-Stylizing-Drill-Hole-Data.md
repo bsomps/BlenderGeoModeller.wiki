@@ -13,7 +13,7 @@ The `Manage Drill Holes` function works by accessing the all the custom properti
 **5.** Choose a desired size (circumference of the cylinders along the drill trace). This defaults to '5' which is generally a good place to start. 
 
 **6.** Utilize the optional check boxes:
-   - Normalize color mapping:
+   - Normalize color mapping (numerical data):
       - This method uses the **Interquartile Range (IQR)** which adjusts the color mapping range based on the middle 50% of the data.
       - Bounds are calculated as:
         - `Lower Bound = Q1 - (scaling_factor × IQR)`
@@ -21,10 +21,17 @@ The `Manage Drill Holes` function works by accessing the all the custom properti
       - This Focuses the color gradient on core data trends without excluding any values, making subtle differences more recognizable. 
       - Increasing the `Scaling Factor` will increase the upper the lower bounds of the data range, thus creating a color map where outliers are highlighted more
 
-   - Log Scale Sizing:
+   - Log Scale Sizing (numerical data):
       - This method will dynamically size the data points (curve objects) along a log scale or linear scale based on the values. Bigger values get bigger sizes. 
        - 1. Select an attribute to apply the sizing to
-       - 2. 
+       - 2. Switch to a linear scale is desired
+       - 3. Using the scaling factor to size op or down the entire group.
+
+   - Contacts to points (categorical data)
+       - When this option is applied, it will generate a disc object along the lower contacts of contrasting categorical values. This means if you have 10 objects called 'sandstone' all adjacent to each other, it will only create the disc when it encounters a different value (ie mudstone)
+       - These disc objects will appear in your scene and as a collection in your outliner. They include the name (copied over) as well as fields for azimuth, dip and polarity as custom properties. 
+
+   - Legend
       
       
       
