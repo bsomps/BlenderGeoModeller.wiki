@@ -8,7 +8,7 @@ The `Manage Drill Holes` function works by accessing the all the custom properti
 
 **3.**  Choose the attribute you would like to plot from the populated list. This list will contain every column from the CSV you used to import the drill holes.
 
-**4.** Select a color map. note the color map options will adjust based on weather your selected column is numerical or categorical. 
+**4.** Select a color map. note the color map options will adjust based on whether your selected column is numerical or categorical. 
 
 **5.** Choose a desired size (circumference of the cylinders along the drill trace). This defaults to '5' which is generally a good place to start. 
 
