@@ -12,6 +12,9 @@ The `Manage Drill Holes` function works by accessing the all the custom properti
 
 **5.** Choose a desired size (circumference of the cylinders along the drill trace). This defaults to '5' which is generally a good place to start. 
 
-**6** Utilize the option check boxes
+**6.** Utilize the option check boxes
+    - The tool first sorts the drill hole data by `hole_id` and `to_depth`, ensuring that the intervals are processed in sequence from shallowest to deepest.
+
+1. **Initial Setup**:
     - The tool first sorts the drill hole data by `hole_id` and `to_depth`, ensuring that the intervals are processed in sequence from shallowest to deepest.
 
