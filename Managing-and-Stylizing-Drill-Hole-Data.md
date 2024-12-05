@@ -37,6 +37,9 @@ The `Manage Drill Holes` function works by accessing the all the custom properti
 **7.** Click `Render` to apply the style
 
 Any inputs and settings can be changed or adjusted. Click `Render` again and it will override the previous style  
+
+
+## Drill Hole Data Query ##
       
       
       
