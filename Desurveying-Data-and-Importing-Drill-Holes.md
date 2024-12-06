@@ -53,6 +53,7 @@ The **Desurvey Tool** allows users to convert interval data from drill holes (in
 **2.** Click `Load CSV` to bring up the file browser and navigate to the desurveyed data file. 
 
 **3.** Once the data file is selected, the drop downs will automatically populate; fill in the appropriate data columns for `Hole_id`, `X` (your desurveyed x coordinate), `Y` (your desurveyed y coordinate) and `Z`(your desurveyed elevation coordinate). Click `Import Drill Holes`
+   - The code converts the raw X and Y coordinate values to match the scene crs set up through blenderGIS when topography is added. 
 
 **4.** Three collections will populate into your scene and outline; `Drill Hole Collection`, `Hole ID Collection` and `Drill Hole Traces`
 
