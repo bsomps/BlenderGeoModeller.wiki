@@ -50,6 +50,8 @@ Any inputs and settings can be changed or adjusted. Click `Render` again and it 
 
 ## Drill Hole Data Query ##
 
+<img width="280" alt="Screenshot 2024-12-05 171646" src="https://github.com/user-attachments/assets/c215fd32-6589-4b8f-9e4c-05d10afc6acb">
+
 **1.** Under `Drilling` click the drop down arrow for `Drill Data Query`
 
 **2.**  Choose the collection holding your drill hole data (This will be called `Drill Hole Collection` if it has not been renamed)
