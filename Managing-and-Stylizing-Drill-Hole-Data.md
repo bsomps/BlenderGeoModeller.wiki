@@ -13,7 +13,8 @@ You'll notice when you initially bring in your drill holes through the drill hol
 
 **4.** Select a color map. note the color map options will adjust based on whether your selected column is numerical or categorical. 
 
-![output(1)](https://github.com/user-attachments/assets/8760fe8b-b2c1-46e5-a4f2-9aa0d3ebd0d5)
+
+<img width="280" alt="Screenshot 2024-12-05 171551" src="https://github.com/user-attachments/assets/8760fe8b-b2c1-46e5-a4f2-9aa0d3ebd0d5">
 
 
 **5.** Choose a desired size (circumference of the cylinders along the drill trace). This defaults to '5' which is generally a good place to start. 
