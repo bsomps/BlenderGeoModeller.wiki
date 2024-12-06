@@ -15,10 +15,11 @@ You'll notice when you initially bring in your drill holes through the drill hol
 
 
 
-
+**Continuous Color Maps**
 <img width="330" alt="Screenshot 2024-12-05 171551" src="https://github.com/user-attachments/assets/094d99a5-d2d0-4f70-8b74-1097c6f5c7a9">
 
 
+**Categorical Color Maps**
 <img width="330" alt="Screenshot 2024-12-05 171551" src="https://github.com/user-attachments/assets/8760fe8b-b2c1-46e5-a4f2-9aa0d3ebd0d5">
 
 
