@@ -2,7 +2,7 @@
 
 You'll notice when you initially bring in your drill holes through the drill hole importer that they are composed 'blank' curve objects (no material is assigned to them). The `Manage Drill Hole` Operator is where you can stylize your drill hole data. The `Manage Drill Holes` function works by accessing the all the custom properties of objects within a collections (this includes all sub-collections within a master collection) By doing this, you can pick and choose which drill holes you want to stylize by moving them around into collections as you see fit. In general, you will mostly be using the `Drill Hole Collection` that is brought in via the `Import Drill Holes` function. From here, you can stylize both numerical and categorical interval data. 
 
-<img width="257" alt="Screenshot 2024-12-05 171551" src="https://github.com/user-attachments/assets/b7d5c3ef-bf91-4baf-9ae0-aacafeabeb80">
+<img width="200" alt="Screenshot 2024-12-05 171551" src="https://github.com/user-attachments/assets/b7d5c3ef-bf91-4baf-9ae0-aacafeabeb80">
 
 
 **1.** Under `Drilling` click the drop down arrow for `Manage Drill Holes`
