@@ -6,7 +6,7 @@ The **Desurvey Tool** allows users to convert interval data from drill holes (in
 
 - **Drill Hole Data**: Must contain intervals defined by `from_depth` and `to_depth`correlated to a unique `hole ID`plus any numerical or categorical data columns.
 - **Survey Data**: Must contain the azimuth and dip measurements at specified depths for each `hole ID`.
-- **Collar Data**: Must contain the easting (X), northing (Y), and elevation (Z) of the drill hole collars.
+- **Collar Data**: Must contain the easting (X), northing (Y), and elevation (Z) of the drill hole collars and total depth of each hole.
 
 **NOTE** collar data CSV can act as the survey data if you do not have survey data or do not wish to use the survey data. In this case, upload your collar sheet in place of the survey sheet and and include the azimuth and dip of each hole and include a `final depth` column as the `depth of survey`
 
