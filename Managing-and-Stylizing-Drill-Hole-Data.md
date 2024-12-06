@@ -35,7 +35,7 @@ You'll notice when you initially bring in your drill holes through the drill hol
       - This method will dynamically size the data points (curve objects) along a log scale or linear scale based on the values. Bigger values get bigger sizes. 
        - 1. Select an attribute to apply the sizing to
        - 2. Switch to a linear scale if desired
-       - 3. Use the scaling factor to size up or down the entire group. ('1' means no scaling is applied)
+       - 3. Use the `Size Multiplier` to size up or down the entire group. ('1' means no scaling is applied)
 
    - Contacts to points (categorical data)
        - When this option is applied, it will generate a disc object along the lower contacts of contrasting categorical values. This means if you have 10 objects called 'sandstone' all adjacent to each other, it will only create the disc when it encounters a different value (ie mudstone)
