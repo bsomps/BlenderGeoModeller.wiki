@@ -1,1 +1,65 @@
-This operator uses the GemPy V3 module to compute surfaces from orientation data. 
+# **GemPy Modeller**
+
+This operator uses the GemPy V3 module to compute geological surfaces from orientation and formation data. The workflow integrates seamlessly with Blender's 3D environment, allowing users to create geologically accurate models.
+
+## **Overview**
+
+The GemPy Modeller feature enables users to:
+- Set model extents using a cube object in the Blender scene.
+- Define formations and orientations based on objects in specified collections.
+- Organize formations into stratigraphic or fault series with customizable relations.
+- Generate surfaces for each stratigraphic or fault series using the GemPy engine.
+
+### **Key Features**
+1. **Georeferenced Extents**: Define model boundaries using a cube object to set `xmin`, `xmax`, `ymin`, `ymax`, `zmin`, and `zmax`.
+2. **Formation and Orientation Data**: Extract custom properties (e.g., azimuth, dip) from objects to create input CSV files for GemPy.
+3. **Series Management**: Organize formations into stratigraphic or fault series, with user-defined order and relations (e.g., `Erode`, `Onlap`, `Basement`).
+4. **Surface Generation**: Compute and visualize geologic surfaces directly in Blender.
+
+---
+
+## **Step-by-Step Guide**
+
+### **1. Define Model Extents**
+- Create a cube object in the scene and position it to enclose the area of interest.
+- Select the cube in the "GemPy Modeller" panel as the **Extents Object**.
+- The cube's bounding box will define the model extents (xmin, xmax, ymin, ymax, zmin, zmax).
+
+### **2. Select Data Collections**
+- In the "GemPy Modeller" panel, choose collections containing **formation points** and **orientation objects**:
+  - **Formations Collection**: Mesh or curve objects representing the positions of geological formations.
+  - **Orientations Collection**: Objects with custom properties (`azimuth`, `dip`, `polarity`) representing structural orientations.
+
+### **3. Organize Series**
+- Add **Stratigraphic Series** or **Fault Series**:
+  - Stratigraphic series can be set to `Erode`, `Onlap`, or `Basement`.
+  - Fault series are automatically categorized as `Fault`.
+- Specify the **order** of each series to represent geologic time (0 = youngest).
+- Use the panel to assign formations to each series.
+
+### **4. Compute the Model**
+- Click the **Compute Model** button to generate geological surfaces.
+- GemPy will calculate surfaces based on the input extents, formations, orientations, and series relations.
+
+### **5. Visualize the Surfaces**
+- The computed surfaces are added as mesh objects to a new collection in Blender.
+- Each surface mesh is assigned a unique material with colors derived from the GemPy series.
+
+---
+
+## **Notes and Limitations**
+- **Refinement Levels**: Adjust refinement (default = 6) for smoother or coarser surfaces.
+- **Lith Blocks**: The current implementation does not support lith block generation directly. Lith blocks can be imported as point clouds and processed manually.
+- **Fault Relations**: Fault relations are dynamically created based on series order.
+- **Console Feedback**: Check the Blender Console (`Window → Toggle System Console`) for progress and details during model computation.
+
+---
+
+## **Tips for Efficient Modeling**
+- Ensure all objects in the selected collections have the necessary custom properties (`azimuth`, `dip`, `polarity`).
+- Use collections with clear and consistent naming to simplify organization.
+- Work with small-to-moderate-sized datasets for optimal performance.
+
+---
+
+For more details about GemPy, visit the [GemPy documentation](https://www.gempy.org/).
