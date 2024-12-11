@@ -27,8 +27,8 @@ The GemPy Modeller feature enables users to:
 
 ### **2. Select Data Collections**
 - In the "GemPy Modeller" panel, choose collections containing **formation points** and **orientation objects**:
-  - **Formations Collection**: Mesh or curve objects representing the positions of geological formations. Note that the code generate a CSV compatible with GemPy based on the selected collection. This means each object will derive the `name` from the name presented in the outliner, the `x`, `y`, and `z` location from the transform table in blender, and the `azimuth`, `polarity`, and `dip` from the custom properties. 
-  - **Orientations Collection**: Objects with custom properties (`azimuth`, `dip`, `polarity`) representing structural orientations.
+  - **Formations Collection**: Mesh or curve objects representing the positions of geological formations. Note that the code generate a CSV compatible with GemPy based on the selected collection. This means each object will become a row in the CSV file and derive the `name` from the name presented in the outliner, the `x`, `y`, and `z` location from the transform table in blender. 
+  - **Orientations Collection**: Objects with custom properties (`azimuth`, `dip`, `polarity`) representing structural orientations. Note that the code generate a CSV compatible with GemPy based on the selected collection. This means each object will become a row in the CSV file and derive the `name` from the name presented in the outliner, the `x`, `y`, and `z` location from the transform table in blender, and the `azimuth`, `dip` and `polarity` from the custom properties.
 
 ### **3. Organize Series**
 - Add **Stratigraphic Series** or **Fault Series**:
