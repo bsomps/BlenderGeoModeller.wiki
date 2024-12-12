@@ -27,7 +27,7 @@ The GemPy Modeller feature enables users to:
 ## **Step-by-Step Guide**
 
 ### **1. Define Model Extents**
-- Create a cube object in the scene and position it to enclose the area of interest.
+- Create a cube object in the scene and position it to enclose the area of interest. TIP -- Set the cube object to appear as wireframe so you can see what it encompasses. 
 - Select the cube in the "GemPy Modeller" panel as the **Extents Object**.
 - The cube's bounding box will define the model extents (xmin, xmax, ymin, ymax, zmin, zmax).
 
