@@ -1,13 +1,10 @@
 
-
-https://github.com/user-attachments/assets/1cf6b14d-f955-421a-b65e-1dff665bb051
-
-
-
-
 # **GemPy Modeller**
 
 This operator uses the GemPy V3 module to compute geological surfaces from orientation and formation data. The workflow integrates with Blender's georeferenced 3D environment, allowing users to create geologically **and** spatially accurate models.
+
+
+https://github.com/user-attachments/assets/3f679e8e-4aac-49e6-a717-e6586bcfc8c5
 
 ## **Overview**
 
