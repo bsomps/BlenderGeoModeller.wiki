@@ -61,16 +61,16 @@ The GemPy Modeller feature enables users to:
 
 ## **Notes and Limitations**
 - **Refinement Levels**: Adjust refinement (default = 6) for smoother or coarser surfaces.
-- **Lith Blocks**: The current implementation does not support lith block generation directly. Lith blocks can be imported as point clouds and processed manually.
+- **Lith Blocks**: The current implementation does not support lith block generation directly. Lith blocks can be imported as point clouds and processed manually (not included in the add on)
 - **Fault Relations**: Fault relations are dynamically created based on series order.
-- **Console Feedback**: Check the Blender Console (`Window → Toggle System Console`) for progress and details during model computation.
+- **Console Feedback**: Check the Blender Console (`Window → Toggle System Console`) to view the stack relations and other details during model computation.
 
 ---
 
 ## **Tips for Efficient Modeling**
-- Ensure all objects in the selected collections have the necessary custom properties (`azimuth`, `dip`, `polarity`).
-- Use collections with clear and consistent naming to simplify organization.
-- Work with small-to-moderate-sized datasets for optimal performance.
+- Ensure all objects in the selected collections have the necessary custom properties (`azimuth`, `dip`, `polarity`) filled out correctly.
+- Ensure clear and consistent naming to simplify organization. A tip for manually selecting points to use for modelling is to move them all to a collection and do a `Batch Rename` on them. 
+- Work with small-to-moderate-sized datasets for optimal performance. large one will have long processing times. 
 
 ---
 
