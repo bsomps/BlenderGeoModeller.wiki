@@ -67,7 +67,7 @@ The GemPy Modeller feature enables users to:
 
 ---
 
-## **Tips for Efficient Modeling**
+## **Tips for Efficient Modelling**
 - Ensure all objects in the selected collections have the necessary custom properties (`azimuth`, `dip`, `polarity`) filled out correctly.
 - Ensure clear and consistent naming to simplify organization. If manually selecting points to use for modelling, move them all to a collection and use `Batch Rename` as you see fit (Edit -> Batch Rename). 
 - When adjusting azimuth, dip or polarity fields within Blender's UI, you can copy any items custom properties to all that you have selected (right click -> copy to selected) 
