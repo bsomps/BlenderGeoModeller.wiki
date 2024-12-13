@@ -42,7 +42,7 @@ You'll notice when you initially bring in your drill holes through the drill hol
        - These disc objects will appear in your scene and as a collection in your outliner. They include the name (copied over) as well as fields for azimuth, dip and polarity as custom properties. 
 
    - Legend (numerical **OR** categorical data)
-       - to generate the legend you must ensure that you have the `text editor` open in one of your editor types. For example, you can change your outliner to text editor by clicking the change editor type icon in the upper left corner of the outliner. Once this is open, the legend will generate in this space. 
+       - to generate the legend you must ensure that you have the `Image Editor` open in one of your editor types. For example, you can change your outliner to image editor by clicking the change editor type icon in the upper left corner of the outliner. Once this is open, the legend will generate in this space. 
 
 **7.** Click `Render` to apply the style
 
