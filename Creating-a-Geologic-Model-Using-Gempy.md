@@ -69,8 +69,9 @@ The GemPy Modeller feature enables users to:
 
 ## **Tips for Efficient Modeling**
 - Ensure all objects in the selected collections have the necessary custom properties (`azimuth`, `dip`, `polarity`) filled out correctly.
-- Ensure clear and consistent naming to simplify organization. A tip for manually selecting points to use for modelling is to move them all to a collection and do a `Batch Rename` on them. 
+- Ensure clear and consistent naming to simplify organization. TIP: when manually selecting points to use for modelling, move them all to a collection and use `Batch Rename` as you see fit (Edit -> Batch Rename). 
 - Work with small-to-moderate-sized datasets for optimal performance. large one will have long processing times. 
+- Take advantage of Blender's extensive editing options once the surfaces are generated (smoothing, re-color, move vertices, boolean clips ect..)
 
 ---
 
