@@ -1,4 +1,4 @@
-The `Point Data` drop down includes operators for importing points, managing and stylizing point data, and querying point data. 
+The `Point Data` drop down includes operators for importing point data, managing and stylizing point data, and querying point data. 
 
 ## Input Data (CSV file)
 
