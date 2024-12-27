@@ -2,7 +2,7 @@ The `Point Data` drop down includes operators for importing point data, managing
 
 ## Input Data (CSV file)
 
-Your CSV fiel must include columns for;
+Your CSV file must include columns for;
 
 - **X**: The easting coordinate. **Ensure it matches the CRS that your blender scene is set to.**
 - **Y**: The northing coordinate.
