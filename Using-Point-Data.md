@@ -13,6 +13,9 @@ Your CSV file must include columns for;
 ## Importing Points
 
 **1.** Under `Point Data` click the drop down arrow for `Import Point Data (CSV)`
+
 **2.** Click `Load CSV` to bring up the file browser and select your CSV file
+
 **3.** Select the appropriate columns for `X` (easting) `Y` (northing) and `Z` (elevation)
+
 **4.** Click `Import Points` to render them into your scene. These will now appear as a collection called `Points Collection` within your outliner. 
