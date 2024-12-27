@@ -11,7 +11,7 @@ For example work flows, please use the following links;
 - [Desurveying Data and Importing Drill Holes](https://github.com/bsomps/BlenderGeoModeller/wiki/Desurveying-data-and-Importing-Drill-Holes)
 - [Drill Hole Planner](https://github.com/bsomps/BlenderGeoModeller/wiki/Drill-Hole-Planner)
 - [Managing and Stylizing Drill Hole Data](https://github.com/bsomps/BlenderGeoModeller/wiki/Managing-and-Stylizing-Drill-Hole-Data)
-- Using Point Data
+- [Using Point Data](https://github.com/bsomps/BlenderGeoModeller/wiki/Using-Point-Data)
 - [Creating a Geologic Model Using Gempy](https://github.com/bsomps/BlenderGeoModeller/wiki/Creating-a-Geologic-Model-Using-Gempy)
 - Creating Interpolated Block Models and Grade Shell Meshes
 - Creating Structral Discs and Planes
