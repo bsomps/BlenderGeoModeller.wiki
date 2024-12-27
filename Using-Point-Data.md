@@ -24,11 +24,10 @@ Your CSV file must include columns for;
 
 This Operator is nearly identical to the 
 
-<img width="280" alt="Screenshot 2024-12-05 171551" src="https://github.com/user-attachments/assets/b7d5c3ef-bf91-4baf-9ae0-aacafeabeb80">
+<img width="280" alt="Screenshot 2024-12-27 083525" src="https://github.com/user-attachments/assets/dca38483-954a-4a12-bd61-06576587669d" />
 
 
-
-**1.** Under `Drilling` click the drop down arrow for `Manage Drill Holes`
+**1.** Under `Point Data` click the drop down arrow for `Manage Point Data`
 
 **2.**  Choose the collection holding your drill hole data (This will be called `Drill Hole Collection` if it has not been renamed)
 
