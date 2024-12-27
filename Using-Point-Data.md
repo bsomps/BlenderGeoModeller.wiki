@@ -63,3 +63,17 @@ This Operator is nearly identical to the `Manage Drill Holes` Operator, with the
 **7.** Click `Render` to apply the style
 
 Any inputs and settings can be changed or adjusted. Click `Render` again and it will override the previous style  
+
+## Point Data Query 
+
+**1.** Under `Point Data` click the drop down arrow for `Point Data Query`
+
+**2.**  Choose the collection holding your point data (This will be called `Points Collection` if it has not been renamed)
+
+**3.** Choose the query property from the populated list 
+   - If the property is **numerical** the lower and upper bounds of the data column are calculated and presented in a text box. Change the upper and lower bounds to query out everything outside of this defined range
+   - If the property is **categorical** check boxes of each unique value will populate. check boxes for values to keep, all others are queried out. 
+
+**4.** Click `Apply Query` to hide objects that are queried out. 
+
+**5.** Click `Reset Query` to bring back the default state.  
