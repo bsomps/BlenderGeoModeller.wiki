@@ -8,7 +8,7 @@ The **Desurvey Tool** allows users to convert interval data from drill holes (in
 - **Survey Data**: Must contain the `azimuth` and `dip` measurements at specified `depths` for each `hole ID`.
 - **Collar Data**: Must contain the `easting (X)`, `northing (Y)`, and `elevation (Z)` of the drill hole collars and `final depth` of each `Hole ID.`
 
-**NOTE:** Ensure that each unique `Hole ID` has a matching `Hole ID` in collars (and surveys) sheet. Most desurveying errors occur from missing or mismatched hole ids between the sheets, you will see ` IndexError: list index out of range`
+**NOTE:** Ensure that each unique `Hole ID` has a matching `Hole ID` in the collars (and surveys) sheet. Most desurveying errors occur from missing or mismatched hole ids between the sheets, you will see ` IndexError: list index out of range`
 
 
 **NOTE:** collar data CSV can act as the survey data if you do not have survey data or do not wish to use the survey data. In this case, upload your collar sheet in place of the survey sheet and and include the azimuth and dip of each hole and use the `final depth` column as the `survey_depth`
