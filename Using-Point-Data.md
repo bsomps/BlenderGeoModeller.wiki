@@ -19,3 +19,7 @@ Your CSV file must include columns for;
 **3.** Select the appropriate columns for `X` (easting) `Y` (northing) and `Z` (elevation)
 
 **4.** Click `Import Points` to render them into your scene. These will now appear as a collection called `Points Collection` within your outliner. 
+
+## Managing and Stylizing Point Data
+
+This Operator is nearly identical to the 
