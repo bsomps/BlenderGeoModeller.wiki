@@ -23,8 +23,9 @@ The GemPy Modeller feature enables users to:
 ---
 
 ### **Input Data**
+- Use the drill hole importer or point data importer to import your data.
 - Input data can be either curve object collections (drill hole interval data) or mesh objects collections (point data).
-- If point or interval data is brought in with fields `Azimuth`, `Dip`, and `Polarity` then your custom properties in Blender will reflect these values, if not, then `Azimuth`, `Dip`, and `Polarity` fields will auto-populate with azimuth=0, dip=0, and polarity=1. The `name` field can be generated using the manager operator. For example, if you stylize your objects based on the a categorical property called `rock type` then this `rock type` name will become the name in the outliner.   
+- If point or interval data is brought in with fields (ie columns in your CSV)`Azimuth`, `Dip`, and `Polarity` then your custom properties in Blender will reflect these values, if not, then `Azimuth`, `Dip`, and `Polarity` fields will auto-populate with azimuth=0, dip=0, and polarity=1. The `name` field can be generated using the manager operator. For example, if you stylize your objects based on the a categorical property called `rock type` then this `rock type` name will become the name in the outliner.   
 
 ---
 
