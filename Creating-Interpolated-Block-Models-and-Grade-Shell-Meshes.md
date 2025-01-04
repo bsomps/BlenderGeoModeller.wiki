@@ -106,11 +106,10 @@ The **RBF Interpolated Block Model** operator allows users to:
 
 The **RBF Grade Shell Mesh** operator generates a mesh representing an isosurface derived from spatially distributed data points. It uses Radial Basis Function (RBF) interpolation combined with a marching cubes algorithm to create a smooth, continuous surface.
 
-![RBF Grade Shell Mesh Example](https://github.com/user-attachments/assets/example_image_url)
 
 ### **Overview**
 
-The **Grade Shell Mesh** feature enables users to:
+The **Grade Shell Mesh** operator allows user to:
 - Select a collection containing spatial data points.
 - Define a bounding box object to constrain interpolation extents.
 - Choose a numerical property (e.g., grade values) for interpolation.
@@ -123,10 +122,10 @@ The **Grade Shell Mesh** feature enables users to:
 ### **Key Features**
 
 1. **Collection-Based Input**  
-   - Select objects from a specified collection containing spatial (`x`, `y`, `z`) and numerical (`data_property`) data.
+   - Uses objects from a specified collection containing any numerical (`data_property`) data.
 
 2. **Bounding Box Extents**  
-   - Define interpolation boundaries using a bounding box object.
+   - Define interpolation boundaries using a bounding box object (cube object).
 
 3. **Cutoff Value for Isosurface**  
    - Specify a threshold value to represent the grade shell.
@@ -149,19 +148,12 @@ The **Grade Shell Mesh** feature enables users to:
 - **Data Property:** Select the numerical property for interpolation (e.g., `Zn_ppm`, `Au_ppm`).
 - **Cutoff Value:** Specify an isosurface threshold value.
 
-### **Example Data Structure**
-
-| Object Name | X       | Y       | Z       | Data Property |
-|------------:|--------:|--------:|--------:|-------------:|
-| Point_001   | 1.2     | 3.4     | 5.6     | 10.5         |
-| Point_002   | 2.3     | 4.5     | 6.7     | 12.7         |
-
 ---
 
 ## **Step-by-Step Guide**
 
 ### **1. Select Input Collection**
-- Go to the **GeoModeller Panel → RBF Grade Shell Mesh**.
+- Go to the **GeoModeller Panel → Numerical Modelling → RBF Grade Shell Mesh**.
 - Use the `Choose Collection` dropdown to select your data collection.
 
 ### **2. Set Bounding Box**
@@ -174,9 +166,9 @@ The **Grade Shell Mesh** feature enables users to:
 - Enter a numerical value for the `Cutoff Value` (e.g., `10.0`) to define the isosurface threshold.
 
 ### **4. Configure Grid and Interpolation**
-- Set `Grid Size` to control mesh resolution (higher values = finer mesh).
+- Set `Grid Size` to control mesh resolution (higher values = finer mesh). 50 is a good starting point.
 - Choose an RBF kernel from the `RBF Function` menu.
-- Adjust `Epsilon Value` or leave it to auto-calculate average point distance.
+- Adjust `Epsilon Value` (for non-linear) or leave it to auto-calculate average point distance.
 
 ### **5. Generate the Grade Shell Mesh**
 - Click **Generate Grade Shell Mesh** to start interpolation and mesh generation.
@@ -194,23 +186,6 @@ The **Grade Shell Mesh** feature enables users to:
 
 ---
 
-## **Notes and Limitations**
-
-- **Grid Size vs. Performance:** Larger grid sizes significantly increase processing time.
-- **Bounding Box Validity:** Ensure all data points lie within the bounding box extents.
-- **Cutoff Value Selection:** The quality of the isosurface depends on the chosen cutoff value.
-- **Console Feedback:** Monitor progress and error messages in Blender's Console (`Window → Toggle System Console`).
-
----
-
-## **Tips for Efficient Modeling**
-
-1. **Data Validation:** Ensure selected objects have consistent spatial and data properties.
-2. **Bounding Box Adjustment:** Keep extents tightly bound to the region of interest.
-3. **Grid Optimization:** Start with a lower grid size for testing, then increase resolution.
-4. **Cutoff Value Fine-Tuning:** Test different cutoff values to optimize the isosurface representation.
-
----
 
 ## **Comparison: Block Model vs. Grade Shell Mesh**
 
