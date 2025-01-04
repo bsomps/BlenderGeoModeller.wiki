@@ -4,6 +4,11 @@ This operator uses Radial Basis Function (RBF) interpolation to create a volumet
 
 ---
 
+
+![RBF Interpolated Block Model Example](https://github.com/user-attachments/assets/c0dae3b8-438e-4c9a-9e46-3d4005412cb4)
+
+
+
 ## **Overview**
 
 The **RBF Interpolated Block Model** operator allows users to:
