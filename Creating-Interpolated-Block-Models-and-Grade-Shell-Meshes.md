@@ -1,6 +1,6 @@
 # **RBF Interpolated Block Model**
 
-This operator uses Radial Basis Function (RBF) interpolation to create a volumetric block model from spatial data points. The workflow integrates with Blender's georeferenced 3D environment, allowing users to visualize interpolated scalar fields efficiently.
+This operator uses Radial Basis Function (RBF) interpolation to create a volumetric block model from spatial data points. The block model operator is very basic in its functionality, many limitations exist and it is not recommended for any resource estimation at this stage.
 
 ---
 
