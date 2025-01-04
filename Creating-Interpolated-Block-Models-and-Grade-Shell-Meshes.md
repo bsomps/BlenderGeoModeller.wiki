@@ -2,11 +2,10 @@
 
 This operator uses Radial Basis Function (RBF) interpolation to create a volumetric block model from spatial data points. The block model operator is very basic in its functionality, many limitations exist and it is not recommended for any resource estimation at this stage.
 
+https://github.com/user-attachments/assets/54d3c5a9-61c6-46ff-bd35-baae7d803064
+
+
 ---
-
-
-![RBF Interpolated Block Model Example](https://github.com/user-attachments/assets/c0dae3b8-438e-4c9a-9e46-3d4005412cb4)
-
 
 
 ## **Overview**
