@@ -83,9 +83,9 @@ The **RBF Interpolated Block Model** operator allows users to:
 
 ## **Notes and Limitations**
 
-- **Grid Size vs. Performance:** Larger grid sizes significantly increase processing time.
+- **Grid Size vs. Performance:** Larger grid sizes significantly increase processing time. Any grid size over 25 will take a considerable amount of time and result in laggy blender scenes. 
 - **Outlier Handling:** Use IQR normalization to minimize the impact of extreme values.
-- **Bounding Box Validity:** Ensure all data points lie within the bounding box extents.
+- **Bounding Box Validity:** All data points do not need to lie within the bounding box extents. The bounding box will clip the data to what it encompasses.
 - **Console Feedback:** Monitor progress and error messages in Blender's Console (`Window → Toggle System Console`).
 
 ---
@@ -95,7 +95,6 @@ The **RBF Interpolated Block Model** operator allows users to:
 1. **Data Validation:** Ensure selected objects have consistent spatial and data properties.
 2. **Bounding Box Adjustment:** Keep extents tightly bound to the region of interest.
 3. **Grid Optimization:** Start with a lower grid size for testing, then increase resolution.
-4. **Batch Processing:** Use Blender's `Batch Rename` tool to streamline object naming conventions.
 
 ---
 
