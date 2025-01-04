@@ -6,6 +6,9 @@ This operator uses the GemPy v3 module to compute geological surfaces from orien
 
 https://github.com/user-attachments/assets/3f679e8e-4aac-49e6-a717-e6586bcfc8c5
 
+https://github.com/user-attachments/assets/c025c9f4-e02c-4e4c-abf9-b2cc4f6481ae
+
+
 ## **Overview**
 
 The GemPy Modeller feature enables users to:
