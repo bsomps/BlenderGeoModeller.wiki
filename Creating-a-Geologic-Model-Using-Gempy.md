@@ -37,7 +37,7 @@ The GemPy Modeller feature enables users to:
 - The cube's bounding box will define the model extents (xmin, xmax, ymin, ymax, zmin, zmax).
 
 ### **2. Select Data Collections**
-- In the "GemPy Modeller" panel, choose collections containing **formation points** and **orientation objects**:
+- In the "GemPy Modeller" panel, choose collections containing **formation objects** and **orientation objects** (These can be the same collection): 
   - **Formations Collection**: Mesh or curve objects representing the positions of geological formations. Note that the code generate a CSV compatible with GemPy based on the selected collection. This means each object will become a row in the CSV file and derive the `name` from the name presented in the outliner, the `x`, `y`, and `z` location from the true xyz location in blender. 
   - **Orientations Collection**: Objects with custom properties (`azimuth`, `dip`, `polarity`) representing structural orientations. Note that the code generate a CSV compatible with GemPy based on the selected collection. This means each object will become a row in the CSV file and derive the `name` from the name presented in the outliner, the `x`, `y`, and `z` location from the true xyz location in blender., and the `azimuth`, `dip` and `polarity` from the custom properties.
 
