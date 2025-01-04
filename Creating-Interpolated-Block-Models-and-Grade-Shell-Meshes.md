@@ -85,22 +85,6 @@ The **RBF Interpolated Block Model** operator allows users to:
 
 ---
 
-## **Notes and Limitations**
-
-- **Grid Size vs. Performance:** Larger grid sizes significantly increase processing time. Any grid size over 25 will take a considerable amount of time and result in laggy blender scenes. 
-- **Outlier Handling:** Use IQR normalization to minimize the impact of extreme values.
-- **Bounding Box Validity:** All data points do not need to lie within the bounding box extents. The bounding box will clip the data to what it encompasses.
-- **Console Feedback:** Monitor progress and error messages in Blender's Console (`Window → Toggle System Console`).
-
----
-
-## **Tips for Efficient Modeling**
-
-1. **Data Validation:** Ensure selected objects have consistent spatial and data properties.
-2. **Bounding Box Adjustment:** Keep extents tightly bound to the region of interest.
-3. **Grid Optimization:** Start with a lower grid size for testing, then increase resolution.
-
----
 
 # **RBF Grade Shell Mesh**
 
@@ -195,9 +179,23 @@ The **Grade Shell Mesh** operator allows user to:
 | **Primary Use**     | Volumetric visualization   | Threshold-based surfaces   |
 | **Grid Control**    | Adjustable resolution      | Adjustable resolution      |
 | **Visualization**   | Organized into collections | Single mesh object         |
-| **Processing Time** | Moderate to High           | Moderate to High           |
+| **Processing Time** | Moderate to High           | Low           |
 
-Both methods are complementary and can be used together for robust geological interpretations.
+## **Notes and Limitations**
+
+- Currently, there are no options for anisotropy or advanced variogram parameterization. (These features are hopefully planned for the next version.) 
+- **Grid Size vs. Performance:** For block models, larger grid sizes significantly increase processing time. Any grid size over 25 will take a considerable amount of time and result in laggy blender scenes. For a grade shell mesh, a grid size of 50 is pretty fast.
+- **Outlier Handling:** Use IQR normalization to minimize the impact of extreme values.
+- **Bounding Box Validity:** All data points do not need to lie within the bounding box extents. The bounding box will clip the data to what it encompasses.
+- **Console Feedback:** Monitor progress and error messages in Blender's Console (`Window → Toggle System Console`).
+
+---
+
+## **Tips for Efficient Modeling**
+
+1. **Data Validation:** Ensure selected objects have consistent spatial and data properties.
+2. **Bounding Box Adjustment:** Keep extents tightly bound to the region of interest.
+3. **Grid Optimization:** Start with a lower grid size for testing, then increase resolution.
 
 ---
 
