@@ -39,22 +39,16 @@ The **RBF Interpolated Block Model** operator allows users to:
 
 ## **Input Data**
 
-- **Collection:** Objects must have valid spatial (`x`, `y`, `z`) and numerical (`data_property`) properties.
+- **Collection:** Choose the collection holding your data objects (can be mesh objects or curve objects) must have valid spatial (`x`, `y`, `z`) and numerical (`data_property`) properties.
 - **Bounding Box:** A Blender object (e.g., cube) defines the model extents.
 - **Data Property:** Select the numerical property for interpolation from the custom object properties.
-
-### **Example Data Structure**
-| Object Name | X       | Y       | Z       | Data Property |
-|------------:|--------:|--------:|--------:|-------------:|
-| Point_001   | 1.2     | 3.4     | 5.6     | 10.5         |
-| Point_002   | 2.3     | 4.5     | 6.7     | 12.7         |
 
 ---
 
 ## **Step-by-Step Guide**
 
 ### **1. Select Input Collection**
-- Go to the **GeoModeller Panel → RBF Interpolated Block Model**.
+- Go to the **GeoModeller Panel → Numerical Modelling → RBF Interpolated Block Model**.
 - Use the `Choose Collection` dropdown to select your data collection.
 
 ### **2. Set Bounding Box**
