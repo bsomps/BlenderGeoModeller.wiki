@@ -102,7 +102,7 @@ The **RBF Interpolated Block Model** operator allows users to:
 
 ---
 
-## **2. RBF Grade Shell Mesh**
+# **RBF Grade Shell Mesh**
 
 The **RBF Grade Shell Mesh** operator generates a mesh representing an isosurface derived from spatially distributed data points. It uses Radial Basis Function (RBF) interpolation combined with a marching cubes algorithm to create a smooth, continuous surface.
 
