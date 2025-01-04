@@ -2,14 +2,12 @@
 
 This operator uses Radial Basis Function (RBF) interpolation to create a volumetric block model from spatial data points. The workflow integrates with Blender's georeferenced 3D environment, allowing users to visualize interpolated scalar fields efficiently.
 
-![RBF Interpolated Block Model Example](https://github.com/user-attachments/assets/example_image_url)
-
 ---
 
 ## **Overview**
 
-The **RBF Interpolated Block Model** feature enables users to:
-- Select a collection containing objects with spatial data and custom properties.
+The **RBF Interpolated Block Model** operator allows users to:
+- Select a collection containing objects with spatial data and custom properties (numerical attributes).
 - Define a bounding box object to set interpolation extents.
 - Choose data properties (e.g., geochemical values) for interpolation.
 - Customize grid resolution, interpolation functions, and normalization settings.
