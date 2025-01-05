@@ -41,10 +41,23 @@ The GemPy Modeller feature enables users to:
 
 ### **2. Select Data Collections**
 - In the "GemPy Modeller" panel, choose collections containing **formation objects** and **orientation objects** (These can be the same collection): 
-  - **Formations Collection**: Mesh or curve objects representing the positions of geological formations. Note that the code generate a CSV compatible with GemPy based on the selected collection. This means each object will become a row in the CSV file and derive the `name` from the name presented in the outliner, the `x`, `y`, and `z` location from the true xyz location in blender. 
+  - **Formations Collection**: Mesh or curve objects representing the positions of the **base** of geological formations. (for example if `Sandstone` contacts `Siltstone` along its lower contact, and `Limestone` along its upper contact, the xyz location for `Sandstone` is where it contacts `Siltstone`)  Note that the code generate a CSV compatible with GemPy based on the selected collection. This means each object will become a row in the CSV file and derive the `name` from the name presented in the outliner, the `x`, `y`, and `z` location from the true xyz location in blender. 
   - **Orientations Collection**: Objects with custom properties (`azimuth`, `dip`, `polarity`) representing structural orientations. Note that the code generate a CSV compatible with GemPy based on the selected collection. This means each object will become a row in the CSV file and derive the `name` from the name presented in the outliner, the `x`, `y`, and `z` location from the true xyz location in blender., and the `azimuth`, `dip` and `polarity` from the custom properties.
+- Check your console to view where the generated CSV file was saved. Your CSV file(s) should have these exact names;
 
-**NOTE** you'll notice in your outliner that if you have, say 10 objects named 'Sandstone' that they will appear Sandtone.001, Sandstone.002, Sandstone.003 ect.. this is OK, when the code generates the CSV for GemPy, it removes all concatenated numbers so they will appear as just 'Sandstone'
+for formations:
+
+| **name**        | **x**       | **y**       |  **z**       |
+|--------------------:|----------------------------:|---------------------------:|---------------------------:|
+
+For Orientations (or formations and orientations as one):
+
+| **name**        | **x**       | **y**       |  **z**       |  **azimuth**       |  **dip**       |  **polarity**       |      
+|--------------------:|----------------------------:|---------------------------:|---------------------------:|----------------------------:|---------------------------:|---------------------------:|
+
+
+
+**NOTE** you'll notice in your outliner that if you have 10 objects named 'Sandstone' that they will appear Sandstone.001, Sandstone.002, Sandstone.003 ect.. this is OK, when the code generates the CSV for GemPy, it removes all concatenated numbers so they will appear as just 'Sandstone'
 
 ### **3. Organize Series**
 - Add **Stratigraphic Series** or **Fault Series**:
