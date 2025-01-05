@@ -14,4 +14,4 @@ For example work flows, please use the following links;
 - [Using Point Data](https://github.com/bsomps/BlenderGeoModeller/wiki/Using-Point-Data)
 - [Creating a Geologic Model Using Gempy](https://github.com/bsomps/BlenderGeoModeller/wiki/Creating-a-Geologic-Model-Using-Gempy)
 - [Creating Interpolated Block Models and Grade Shell Meshes](https://github.com/bsomps/BlenderGeoModeller/wiki/Creating-Interpolated-Block-Models-and-Grade-Shell-Meshes)
-- Creating Structral Discs and Planes
+- [Creating Structral Discs and Planes](https://github.com/bsomps/BlenderGeoModeller/wiki/Creating-Structral-Discs-and-Planes)
