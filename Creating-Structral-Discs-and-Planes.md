@@ -2,6 +2,8 @@
 
 These operators generate structural planes or discs in an orientation based on spatial data points with associated **strike** and **dip** attributes, allowing visualization and interpretation of geological orientations.
 
+https://github.com/user-attachments/assets/9a53c11e-a47a-4d95-af3d-66f65759e731
+
 
 ---
 
