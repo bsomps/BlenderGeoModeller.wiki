@@ -5,7 +5,7 @@ The **Desurvey Tool** allows users to convert interval data from drill holes (in
 ## Input Data
 
 - **Downhole Data**: Must contain intervals defined by `from_depth` and `to_depth`columns correlated to a unique `hole ID`... plus any numerical or categorical data columns. Remember, if your coordinate system is in meters, make sure the from_depth and to_depth columns use meters. 
-- **Survey Data**: Must contain the `azimuth` and `dip` measurements at specified `depths` for each `hole ID`.
+- **Survey Data**: Must contain the `azimuth` and `dip` measurements at specified `depths` for each `hole ID`. Ensure dip values are negative numbers.
 - **Collar Data**: Must contain the `easting (X)`, `northing (Y)`, and `elevation (Z)` of the drill hole collars and `final depth` of each `Hole ID.`
     - `Start Depth` is used for wedged drill holes, if all holes start from surface set `Start Depth` to `None`
 
