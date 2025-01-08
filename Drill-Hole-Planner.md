@@ -3,7 +3,7 @@ The drill hole planner operator is designed to both export and import planned dr
 ## Input Data
 
 - **Hole ID**: The unique identifier for each planned hole (e.g. DDH-01)
-- **X**: The easting coordinate of the collar location. Ensure geographic coordinate system (meters or feet). Ensure it matches the CRS that your blender scene is set to.
+- **X**: The easting coordinate of the collar location. Ensure projected coordinate system (meters). Ensure it matches the CRS that your blender scene is set to.
 - **Y**: The northing coordinate of the collar location.
 - **Z**: The elevation of the collar location (meters or feet).
 - **Total Depth**: Planned total depth for each hole, meters or feet - which ever your coordinate system corresponds to.
