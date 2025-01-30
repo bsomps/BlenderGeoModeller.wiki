@@ -39,11 +39,11 @@ The GemPy Modeller feature enables users to:
 - Select the cube in the "GemPy Modeller" panel as the **Extents Object**.
 - The cube's bounding box will define the model extents (xmin, xmax, ymin, ymax, zmin, zmax).
 
-### **2. Name the Model and Set the Refinement level (octree levels)
+### **2. Name the Model and Set the Refinement level (octree levels)**
 - Name the model (can use spaces)
 - Define a level of refinement (recommendation = 6). Higher refinement levels increase computational costs.
 
-### **3. Select Structral Data Format.
+### **3. Select Structral Data Format.**
 - Under `Data Uses` choose either dip direction (i.e. azimuth) or right-hand rule (i.e. strike)
 - **important** to choose this before step #4
 
