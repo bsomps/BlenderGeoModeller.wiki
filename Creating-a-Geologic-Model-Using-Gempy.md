@@ -39,7 +39,15 @@ The GemPy Modeller feature enables users to:
 - Select the cube in the "GemPy Modeller" panel as the **Extents Object**.
 - The cube's bounding box will define the model extents (xmin, xmax, ymin, ymax, zmin, zmax).
 
-### **2. Select Data Collections**
+### **2. Name the Model and Set the Refinement level (octree levels)
+- Name the model (can use spaces)
+- Define a level of refinement (recommendation = 6). Higher refinement levels increase computational costs.
+
+### **3. Select Structral Data Format.
+- Under `Data Uses` choose either dip direction (i.e. azimuth) or right-hand rule (i.e. strike)
+- **important** to choose this before step #4
+
+### **4. Select Data Collections**
 - In the "GemPy Modeller" panel, choose collections containing **formation objects** and **orientation objects** (These can be the same collection): 
   - **Formations Collection**: Mesh or curve objects representing the positions of the **base** of geological formations. (for example if `Sandstone` contacts `Siltstone` along its lower contact, and `Limestone` along its upper contact, the xyz location for `Sandstone` is where it contacts `Siltstone`)  Note that the code generate a CSV compatible with GemPy based on the selected collection. This means each object will become a row in the CSV file and derive the `name` from the name presented in the outliner, the `x`, `y`, and `z` location from the true xyz location in blender. 
   - **Orientations Collection**: Objects with custom properties (`azimuth`, `dip`, `polarity`) representing structural orientations. Note that the code generate a CSV compatible with GemPy based on the selected collection. This means each object will become a row in the CSV file and derive the `name` from the name presented in the outliner, the `x`, `y`, and `z` location from the true xyz location in blender., and the `azimuth`, `dip` and `polarity` from the custom properties.
@@ -59,18 +67,18 @@ For Orientations (or formations and orientations as one):
 
 **NOTE** you'll notice in your outliner that if you have 10 objects named 'Sandstone' that they will appear Sandstone.001, Sandstone.002, Sandstone.003 ect.. this is OK, when the code generates the CSV for GemPy, it removes all concatenated numbers so they will appear as just 'Sandstone'
 
-### **3. Organize Series**
+### **5. Organize Series**
 - Add **Stratigraphic Series** or **Fault Series**:
   - Stratigraphic series can be set to `Erode`, `Onlap`, or `Basement`.
   - Fault series are automatically categorized as `Fault`.
-- Specify the **order** of each series to represent geologic time (0 = youngest).
-- Use the panel to assign formations to each series.
+- Specify the **order** of each series to represent geologic time **(0 = youngest)**.
+- Use the check boxes in the panel to assign formations to each series.
 
-### **4. Compute the Model**
+### **6. Compute the Model**
 - Click the **Compute Model** button to generate geological surfaces.
 - GemPy will calculate surfaces based on the input extents, formations, orientations, and series relations.
 
-### **5. Visualize the Surfaces**
+### **7. Visualize the Surfaces**
 - The computed surfaces are added as mesh objects to a new collection in Blender.
 - Each surface mesh is assigned a unique material with colors derived from the GemPy series.
 
