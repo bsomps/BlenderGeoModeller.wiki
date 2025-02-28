@@ -15,13 +15,14 @@ The GemPy Modeller feature enables users to:
 - Set model extents using a cube object in the Blender scene.
 - Define formations and orientations based on objects in specified collections.
 - Organize formations into stratigraphic or fault series with customizable relations.
-- Generate surfaces for each stratigraphic or fault series using the GemPy engine.
+- Generate surfaces (and lith blocks) for each stratigraphic or fault series using the GemPy engine.
 
 ### **Key Features**
 1. **Georeferenced Extents**: Define model boundaries using a cube object to set `xmin`, `xmax`, `ymin`, `ymax`, `zmin`, and `zmax`.
 2. **Formation and Orientation Data**: Extract custom properties (e.g., azimuth, dip) from objects to create input CSV files for GemPy.
 3. **Series Management**: Organize formations into stratigraphic or fault series, with user-defined order and relations (e.g., `Erode`, `Onlap`, `Basement`).
 4. **Surface Generation**: Compute and visualize geologic surfaces directly in Blender.
+5. **Lith Block Generation** Check box of optional creation of lith blocks 
 
 ---
 
@@ -78,15 +79,15 @@ For Orientations (or formations and orientations as one):
 - Click the **Compute Model** button to generate geological surfaces.
 - GemPy will calculate surfaces based on the input extents, formations, orientations, and series relations.
 
-### **7. Visualize the Surfaces**
+### **7. Visualize the Model**
 - The computed surfaces are added as mesh objects to a new collection in Blender.
-- Each surface mesh is assigned a unique material with colors derived from the GemPy series.
+- If selected, the lith blocks are added as mesh objects to the scene and collection.
+- Each surface/lith block mesh is assigned a unique material with colors derived from the GemPy series.
 
 ---
 
 ## **Notes and Limitations**
 - **Refinement Levels**: Adjust refinement (default = 6) for smoother or coarser surfaces.
-- **Lith Blocks**: The current implementation does not support lith block generation directly. Lith blocks can be imported as point clouds and processed manually (not included in the add on)
 - **Fault Relations**: Fault relations are dynamically created based on series order.
 - **Console Feedback**: Check the Blender Console (`Window → Toggle System Console`) to view the stack relations and other details during model computation.
 
