@@ -55,7 +55,7 @@ https://github.com/user-attachments/assets/292aa613-f1bb-4f4c-8c8d-b5f833de6000
 - In the "GemPy Modeller" panel, choose collections containing **formation objects** and **orientation objects** (These can be the same collection): 
   - **Formations Collection**: Mesh or curve objects representing the positions of the **base** of geological formations. (for example if `Sandstone` contacts `Siltstone` along its lower contact, and `Limestone` along its upper contact, the xyz location for `Sandstone` is where it contacts `Siltstone`)  Note that the code generate a CSV compatible with GemPy based on the selected collection. This means each object will become a row in the CSV file and derive the `name` from the name presented in the outliner, the `x`, `y`, and `z` location from the true xyz location in blender. 
   - **Orientations Collection**: Objects with custom properties (`azimuth`, `dip`, `polarity`) representing structural orientations. Note that the code generate a CSV compatible with GemPy based on the selected collection. This means each object will become a row in the CSV file and derive the `name` from the name presented in the outliner, the `x`, `y`, and `z` location from the true xyz location in blender., and the `azimuth`, `dip` and `polarity` from the custom properties.
-- Check your console to view where the generated CSV file was saved. Your CSV file(s) should have these exact names;
+- Check your console to view where the generated CSV file was saved. Your CSV file(s) should have these exact header names;
 
 for formations:
 
