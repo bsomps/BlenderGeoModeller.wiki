@@ -15,7 +15,6 @@ https://github.com/user-attachments/assets/292aa613-f1bb-4f4c-8c8d-b5f833de6000
 
 ## **Overview**
 
-The GemPy Modeller feature enables users to:
 - Set model extents using a cube object in the Blender scene.
 - Define formations and orientations based on objects in specified collections.
 - Organize formations into stratigraphic or fault series with customizable relations.
@@ -33,7 +32,7 @@ The GemPy Modeller feature enables users to:
 ### **Input Data**
 - Use the drill hole importer or point data importer to add your data into the Blender scene.
 - Input data can be either curve object collections (drill hole interval data) or mesh objects collections (point data).
-- If point or interval data is brought in with fields (ie columns in your CSV)`Azimuth`, `Dip`, and `Polarity` then your custom properties in Blender will reflect these values, if not, then `Azimuth`, `Dip`, and `Polarity` fields will auto-populate with azimuth=0, dip=0, and polarity=1. The `name` field can be generated using the manager operator. For example, if you stylize your objects based on the a categorical property called `rock type` then this `rock type` name will become the name in the outliner.   
+- If point or interval data is brought in with fields (ie columns in your CSV)`azimuth`, `dip`, and `polarity` then your custom properties in Blender will reflect these values, if not, then `azimuth`, `dip`, and `polarity` fields will auto-populate with azimuth=0, dip=0, and polarity=1. The `name` field can be generated using the manager operator. For example, if you stylize your objects based on the a categorical property called `rock type` then this `rock type` name will become the name in the outliner.   
 
 ---
 
@@ -87,6 +86,7 @@ For Orientations (or formations and orientations as one):
 - The computed surfaces are added as mesh objects to a new collection in Blender.
 - If selected, the lith blocks are added as mesh objects to the scene and collection.
 - Each surface/lith block mesh is assigned a unique material with colors derived from the GemPy series.
+- Remember to check the structural frame in the console window to verify input parameters.
 
 ---
 
