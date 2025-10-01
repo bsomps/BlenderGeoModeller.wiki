@@ -1,6 +1,6 @@
 For detailed documentation on BlenderGIS, Please refer to the github page here: https://github.com/domlysz/BlenderGIS
 
-This work flow example will go through how to set up topography and use georeferenced images from GIS software (QGIS used here) at the project scale.
+This work flow example will go through how to set up topography and use georeferenced images from GIS software (QGIS used here) at the project scale. I recommend starting with this step before using the BlenderGeoModeller add-on so that the scene georeferencing is all set up. 
 
 # **Exporting Data From QGIS**
 
@@ -26,4 +26,9 @@ https://github.com/user-attachments/assets/60733663-e830-4dd2-b26d-bf60ced3251a
 
 https://github.com/user-attachments/assets/81a18847-50c3-40ba-8620-b3240c33a0c2
 
+A few things have now happened, which makes this an important starting step before using the BlenderGeoModeller add-on:
+1) Your blender scene now exists in georeferenced space centered on blender origin. To check your scene georeferencing, you can go to the `Scene Properties` (little cone icon) and expand the `Custom Properties` dropdown.
+2) Your 3D view `Clip Start` and `Clip end` have automatically been adjusted based on the size of your DEM. This is important because Blender will often set a small `Clip End` by default, which will clip almost everything out of scene when working with scale of a DEM. To adjust the `Clip Start` and `Clip end` go to `View` tab in the N menu and expand the `View` dropdown.
+3) You can verify things are being imported in the right place by using the `Geo-coordinates` tool. Go to the `View` tab in the N menu and expand the Geoscene dropdown. Click and `Geo-coordinates` and move the mouse around. Your mouse movement will dynamically update the coordinates being displayed in the upper left hand corner of the 3D viewport.  
+4) Any objects created in blender (drill hole traces, geo models ect) can now be exported as a shapefile. 
 
